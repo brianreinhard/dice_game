@@ -2,11 +2,11 @@
 
 1. Clone the repository:
    ```
-   git clone <repository-url>
-   cd dice-game-project
+   git clone https://github.com/brianreinhard/dice_game)
+   cd dice_game
    ```
 
-2. Set up a virtual environment (optional but recommended):
+2. Set up a virtual environment:
    ```
    python -m venv venv
    source venv/bin/activate
