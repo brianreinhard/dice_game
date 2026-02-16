@@ -2,7 +2,7 @@
 
 1. Clone the repository:
    ```
-   git clone https://github.com/brianreinhard/dice_game)
+   git clone https://github.com/brianreinhard/dice_game
    cd dice_game
    ```
 
